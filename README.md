@@ -1,2 +1,2 @@
 
-I love myself
+This is a repo to store all of my learning process in C, Python, HTML, Javascript, SQL, And more...
