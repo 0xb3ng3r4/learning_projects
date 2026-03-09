@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            // TODO: Add code to check answers to questions remember to use document.querySelector & addEventListener
+            document.addEventListener('DOMContentLoaded', function() {
+                document.querySelectorAll('.mcq').forEach(button => {
+                    button.addEventListener('click', function() {
+
+                        document.querySelectorAll('.mcq').forEach(btn => {
+                        btn.classList.remove('green-button', 'red-button');
+                    });
+                        if (this.textContent === 'nigger') {
+                            document.getElementById('answer1').textContent = "Correct!";
+                            this.classList.add('green-button');
+                        }
+                        else {
+                            document.getElementById('answer1').textContent = "Incorrect";
+                            this.classList.add('red-button');
+                        }
+                    });
+                });
+                document.querySelector('.submit').addEventListener('click', function() {
+                    inputxt = document.querySelector('#response').value;
+
+                    if (inputxt.toLowerCase() === 'trump') {
+                        document.getElementById('answer2').textContent = "Correct!";
+                        document.querySelector('#response').style.backgroundColor = 'green';
+                        document.querySelector('#response').style.color = 'white';
+                    }
+                    else {
+                        document.getElementById('answer2').textContent = "Incorrect";
+                        document.querySelector('#response').style.backgroundColor = 'red';
+                        document.querySelector('#response').style.color = 'white';
+                    }
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr>
+                <!-- TODO: Add multiple choice question here -->
+                 <h3>How do You call black people in america?</h3>
+                 <button class="mcq">By their name</button>
+                 <button class="mcq">slave</button>
+                 <button class="mcq">nigger</button> <!-- Correct Answer -->
+                 <div id="answer1"></div>
+            </div>
+
+            <div class="section">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+                <!-- TODO: Add free response question here -->
+                 <h3>What is the best president in the USA, ever in history</h3>
+                 <input type="text" id="response" name="answer" placeholder="Best President">
+                 <button class="submit">Submit</button>
+                 <div id="answer2"></div>
+            </div>
+        </div>
+    </body>
+</html>

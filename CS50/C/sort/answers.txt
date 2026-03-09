@@ -1,0 +1,38 @@
+sort1 uses: merge sort
+srt5000: 0.063s
+rdm5000: 0.063s
+rvs5000: 0.080s
+srt10000: 0.072
+rdm10000: 0.234
+rvs10000: 0.212
+Srt50000: 0.445
+Rdm50000:
+Rvs50000:
+
+How do you know?: Because it lasted the least on the best case and
+
+sort2 uses: merge sort
+srt5000: 0.023s
+rdm5000: 0.027s
+rvs5000: 0.029s
+Srt10000: 0.097
+Rdm10000: 0.077
+Rvs10000: 0.044
+Srt50000: 0.486
+Rdm50000: 0.435
+Rvs50000: 0.459
+
+How do you know?: Because its neither of the other options
+
+sort3 uses: bubble sort
+srt5000: 0.097
+rdm5000: 0.052
+rvs5000: 0.100
+Srt10000: 0.185
+Rdm10000: 0.147
+Rvs10000: 0.150
+Srt50000: 2.341
+Rdm50000: 2.220
+Rvs50000: 2.461
+
+How do you know?: Because the other algorithms went faster on the 5000 and all of these answers were not far so, n log n
