@@ -1,16 +1,16 @@
 # 0xb3ng3r4
-This is a repository that stores my progress throught self-taught journey of cybersecurity, computer languages, and pentesting. Logging my journey to be a professional Red Teamer, specializing in low-level, and binary exploitation.
+This is a repository that stores my progress throught self-taught journey of cybersecurity, computer languages, and pentesting. 
+Logging my journey to be a professional Red Teamer, specializing in low-level, and binary exploitation.
 This repo includes:
 * Notes of hands-on cybersecurity labs
 * Script and tools developed during learning and practice
 * Notes and cheatsheets
 * Coding exercises and labs
----
+
 ## Current Learning progress:
 Currently coursing advanced penetration testing course CPTS in HTB Platform - 80% completed
 Please view my HTB profile here: https://profile.hackthebox.com/profile/019d1f58-2c46-7241-b7ec-7706171bb91f?utm_medium=copy_url
-![HackTheBox](https://img.shields.io/badge/HackTheBox-%239FEF00.svg?style=for-the-badge&logo=hackthebox&logoColor=black)
----
+
 ## Repository Structure:
 *learning_projects/*
 - CS50/ # Compilation of computer languages learned and practiced during the CS50 Computer Science course
@@ -22,7 +22,6 @@ Please view my HTB profile here: https://profile.hackthebox.com/profile/019d1f58
 
 ### Languages:
 ![Static Badge](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Static Badge](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
 
 ### Frequent use and experience:
@@ -38,3 +37,5 @@ Please view my HTB profile here: https://profile.hackthebox.com/profile/019d1f58
 ![Static Badge](https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=Hack%20The%20Box&logoColor=9FEF00)
 ![Static Badge](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=Codewars&logoColor=white)
 
+---
+> 🔥*Follow this repository to follow my progress!* 🔥
