@@ -1,6 +1,7 @@
 # 0xb3ng3r4
 This is a repository that stores my progress throught self-taught journey of cybersecurity, computer languages, and pentesting. 
 Logging my journey to be a professional Red Teamer, specializing in low-level, and binary exploitation.
+
 This repo includes:
 * Notes of hands-on cybersecurity labs
 * Script and tools developed during learning and practice
@@ -9,6 +10,7 @@ This repo includes:
 
 ## Current Learning progress:
 Currently coursing advanced penetration testing course CPTS in HTB Platform - 80% completed
+
 Please view my HTB profile here: https://profile.hackthebox.com/profile/019d1f58-2c46-7241-b7ec-7706171bb91f?utm_medium=copy_url
 
 ## Repository Structure:
