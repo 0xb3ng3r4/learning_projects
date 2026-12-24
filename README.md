@@ -11,7 +11,7 @@ This repo includes:
 ## Current Learning progress:
 Currently coursing advanced penetration testing course CPTS in HTB Platform - 80% completed
 
-Please view my HTB profile here: https://profile.hackthebox.com/profile/019d1f58-2c46-7241-b7ec-7706171bb91f?utm_medium=copy_url
+Please view my HTB profile here: https://profile.hackthebox.com/profile/019d1f58-2c46-7241-b7ec-7706171bb91f
 
 ## Repository Structure:
 *learning_projects/*
